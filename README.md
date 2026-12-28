@@ -1,10 +1,55 @@
 # SOC Log Analyzer
 
+![CI](https://github.com/harsh-bhadriraju/soc-log-analyzer/actions/workflows/ci.yml/badge.svg)
+
 Finds attacks in Linux login logs and maps them to MITRE ATT&CK.
 
 **[Open the live tool](https://harsh-bhadriraju.github.io/soc-log-analyzer/)** and choose "Load sample attack".
 
 Logs are analyzed in the browser and are never uploaded.
+
+**Category:** SOC Analyst Tools
+
+## Problem
+
+Login logs are long, and the few lines that show a break-in are easy to miss.
+
+## Key features
+
+- Finds attacks and ranks them by severity
+- Links a successful login to the failures before it
+- Suggests a next step for every finding
+- Exports findings as CSV
+
+## Technologies
+
+JavaScript, HTML and CSS without libraries. Tested with the Node.js test runner.
+
+## Architecture
+
+```mermaid
+flowchart LR
+  A[Pasted or opened log] --> B[parseLine]
+  B --> C[Detection rules]
+  C --> D[Ranked findings]
+  D --> E[Table and CSV report]
+```
+
+## Installation
+
+Nothing to install. Use the live tool, or run it locally:
+
+```
+git clone https://github.com/harsh-bhadriraju/soc-log-analyzer.git
+cd soc-log-analyzer
+python -m http.server 8000
+```
+
+Then open http://localhost:8000.
+
+## Screenshot
+
+![Findings from the sample log](screenshots/findings.png)
 
 ## Detection rules
 
@@ -28,3 +73,11 @@ Logs are analyzed in the browser and are never uploaded.
 ## Tests
 
 Needs Node.js 18 or newer: `node --test`
+
+## Ethical and legal notice
+
+For education and defense only. Analyze only logs, links and data that you own or have permission to use.
+
+## License
+
+[MIT](LICENSE)
