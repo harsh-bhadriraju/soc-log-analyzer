@@ -1,0 +1,24 @@
+:root{--bg:#f6f5f0;--panel:#fff;--ink:#1d2420;--mute:#5b665f;--line:#d9dbd2;--accent:#1f6b4a;--accent-ink:#fff;--high:#b3261e;--med:#9a5b00;--low:#2b5f8a;--ok:#1f6b4a;--slime:#c79a00}
+@media (prefers-color-scheme:dark){:root{--bg:#141815;--panel:#1c221e;--ink:#e8ece6;--mute:#9daaa1;--line:#323b35;--accent:#7fd1a6;--accent-ink:#0f1512;--high:#ff9a91;--med:#f0b75a;--low:#8fc3ee;--ok:#7fd1a6;--slime:#f0c93a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+main,header,footer{max-width:1000px;margin:auto;padding:0 20px}
+header{padding-top:40px}header h1{font-size:2.1rem;line-height:1.15;margin:0 0 8px;letter-spacing:-.02em}
+header p{max-width:62ch;color:var(--mute);margin:0 0 20px}
+h2{font-size:1.2rem;margin:0 0 6px}a{color:var(--accent)}
+section,.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:20px;margin:0 0 18px}
+label{display:block;font-weight:600;margin:10px 0 4px}
+input,textarea,select{width:100%;padding:10px;border:1px solid var(--line);border-radius:7px;background:var(--bg);color:var(--ink);font:inherit}
+textarea,.mono,code,pre{font-family:ui-monospace,Consolas,Menlo,monospace;font-size:.88rem}
+textarea{min-height:130px;resize:vertical}
+button,.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);border:0;border-radius:7px;padding:10px 16px;font:inherit;font-weight:600;cursor:pointer;text-decoration:none;margin:10px 8px 0 0}
+button.alt,.btn.alt{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+:focus-visible{outline:3px solid var(--slime);outline-offset:2px}
+.out{margin-top:14px;overflow-wrap:anywhere}.out:empty{display:none}
+.note{color:var(--mute);font-size:.92rem}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.high{color:var(--high)}.medium{color:var(--med)}.low{color:var(--low)}.ok{color:var(--ok)}.high,.medium,.low,.ok{font-weight:700}
+footer{padding:10px 20px 40px;color:var(--mute);font-size:.92rem}
+nav{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:20px}
+pre{white-space:pre-wrap;margin:6px 0}
+td{white-space:pre-line}th{white-space:nowrap}

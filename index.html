@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SOC Log Analyzer</title><meta name="description" content="Find attacks in Linux login logs, mapped to MITRE ATT&amp;CK"><link rel="stylesheet" href="style.css"></head><body>
+<header><h1>SOC Log Analyzer</h1><p>Paste a Linux login log to find brute force, password spraying, suspicious logins and new accounts. Each finding is mapped to MITRE ATT&amp;CK.</p></header>
+<main><section><label for="log">auth.log or secure log</label><textarea id="log" spellcheck="false"></textarea>
+<label for="file">Or open a file</label><input type="file" id="file">
+<button id="go">Analyze log</button><button class="alt" id="sample">Load sample attack</button>
+<p class="note">The log is analyzed in your browser and is never uploaded.</p></section>
+<div id="out" aria-live="polite"></div></main>
+<footer>Learning project. A clean result does not prove that a system is safe. <a href="https://github.com/harsh-bhadriraju/soc-log-analyzer">Source code</a> · <a href="https://harsh-bhadriraju.github.io/">Portfolio</a></footer>
+<script src="dom.js"></script><script src="analyzer.js"></script><script src="app.js"></script></body></html>
