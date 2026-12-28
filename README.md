@@ -57,7 +57,7 @@ Then open http://localhost:8000.
 |---|---|---|
 | Brute force | 5 or more failures from one address in 10 minutes | T1110.001 |
 | Password spraying | The same, across 4 or more accounts | T1110.003 |
-| Login after repeated failures | Success from that address within 1 hour | T1078 |
+| Login after repeated failures | Success from an address with 5 or more failures in the hour before | T1078 |
 | Direct root login | Any accepted root login | T1078.003 |
 | New account created | `useradd` entry | T1136.001 |
 | Root shell through sudo | `sudo` starting a shell | T1548.003 |
@@ -73,6 +73,10 @@ Then open http://localhost:8000.
 ## Tests
 
 Needs Node.js 18 or newer: `node --test`
+
+## Interview preparation
+
+A beginner-friendly explanation of the code is in [INTERVIEW_PREPARATION.md](INTERVIEW_PREPARATION.md).
 
 ## Ethical and legal notice
 
